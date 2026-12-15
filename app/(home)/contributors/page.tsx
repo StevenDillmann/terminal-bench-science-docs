@@ -25,6 +25,7 @@ const industrySponsors = [
   ['Anthropic', 'https://www.anthropic.com/'],
   ['Artificial Analysis', 'https://artificialanalysis.ai/'],
   ['Bespoke Labs', 'https://bespokelabs.ai/'],
+  ['DeepSeek', 'https://www.deepseek.com/'],
   ['Google DeepMind', 'https://deepmind.google/'],
   ['Hugging Face', 'https://huggingface.co/'],
   ['Meta', 'https://ai.meta.com/'],
