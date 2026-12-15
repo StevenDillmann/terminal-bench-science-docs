@@ -27,6 +27,7 @@ const industrySponsors = [
   ['Bespoke Labs', 'https://bespokelabs.ai/'],
   ['Google DeepMind', 'https://deepmind.google/'],
   ['Hugging Face', 'https://huggingface.co/'],
+  ['Meta', 'https://ai.meta.com/'],
   ['Modal', 'https://modal.com/'],
   ['Moonshot AI', 'https://www.moonshot.ai/'],
   ['OpenAI', 'https://openai.com/'],
