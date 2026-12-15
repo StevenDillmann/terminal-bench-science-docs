@@ -525,6 +525,11 @@ export const CONTRIBUTOR_GROUPS: ContributorGroup[] = [
         affiliation: 'Laude Institute',
         href: 'https://scholar.google.com/citations?user=0VwIiIsAAAAJ',
       },
+      {
+        name: 'Gian Segato',
+        affiliation: 'Anthropic',
+        href: 'https://giansegato.com/',
+      },
     ],
   },
   {
