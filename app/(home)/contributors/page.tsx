@@ -12,6 +12,10 @@ const researchPartners = [
     'https://hai.stanford.edu/',
   ],
   ['Stanford AI Measurement Science (AIMS)', 'https://aimslab.stanford.edu/'],
+  [
+    'Stanford Center for Decoding the Universe',
+    'https://datascience.stanford.edu/kipacsds-center-decoding-universe',
+  ],
   ['2077AI Open Source Foundation', 'https://www.2077ai.com/'],
   [
     'NSF AI Institute for Foundations of Machine Learning (IFML)',
