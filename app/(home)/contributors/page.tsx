@@ -32,6 +32,7 @@ const industrySponsors = [
   ['DeepSeek', 'https://www.deepseek.com/'],
   ['Google DeepMind', 'https://deepmind.google/'],
   ['Hugging Face', 'https://huggingface.co/'],
+  ['Manifest', 'https://www.manifest.sh/'],
   ['Meta', 'https://ai.meta.com/'],
   ['Modal', 'https://modal.com/'],
   ['Moonshot AI', 'https://www.moonshot.ai/'],
