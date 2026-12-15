@@ -571,6 +571,11 @@ export const CONTRIBUTOR_GROUPS: ContributorGroup[] = [
         href: 'https://scholar.google.com/citations?user=yHnDnvcAAAAJ',
       },
       {
+        name: 'Ben Nachman',
+        affiliation: 'Stanford University, SLAC',
+        href: 'https://profiles.stanford.edu/benjamin-nachman',
+      },
+      {
         name: 'Russ Poldrack',
         affiliation: 'Stanford University',
         href: 'https://scholar.google.com/citations?user=RbmLvDIAAAAJ',
